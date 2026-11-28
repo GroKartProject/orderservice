@@ -1,0 +1,11 @@
+E:\SoaProject\orderservice\src\main\java\soaproject\client\InventoryClient.java
+E:\SoaProject\orderservice\src\main\java\soaproject\client\ProductClient.java
+E:\SoaProject\orderservice\src\main\java\soaproject\config\RestTemplateConfig.java
+E:\SoaProject\orderservice\src\main\java\soaproject\config\SecurityConfig.java
+E:\SoaProject\orderservice\src\main\java\soaproject\controller\OrderController.java
+E:\SoaProject\orderservice\src\main\java\soaproject\model\Order.java
+E:\SoaProject\orderservice\src\main\java\soaproject\model\OrderItem.java
+E:\SoaProject\orderservice\src\main\java\soaproject\OrderServiceApplication.java
+E:\SoaProject\orderservice\src\main\java\soaproject\repository\OrderRepository.java
+E:\SoaProject\orderservice\src\main\java\soaproject\service\JwtValidationService.java
+E:\SoaProject\orderservice\src\main\java\soaproject\service\OrderService.java

@@ -1,0 +1,11 @@
+soaproject\controller\OrderController.class
+soaproject\service\OrderService.class
+soaproject\client\InventoryClient.class
+soaproject\config\RestTemplateConfig.class
+soaproject\OrderServiceApplication.class
+soaproject\model\Order.class
+soaproject\service\JwtValidationService.class
+soaproject\client\ProductClient.class
+soaproject\repository\OrderRepository.class
+soaproject\config\SecurityConfig.class
+soaproject\model\OrderItem.class
